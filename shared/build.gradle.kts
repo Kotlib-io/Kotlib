@@ -52,7 +52,7 @@ kotlin {
     // ==================== Android ====================
 
     android {
-        namespace = "com.mmdpuff.kotlib.shared"
+        namespace = "io.github.kotlib.shared"
 
         compileSdk {
             version = release(

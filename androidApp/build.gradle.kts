@@ -20,7 +20,7 @@ dependencies {
 }
 
 android {
-    namespace = "com.mmdpuff.kotlib"
+    namespace = "io.github.kotlib"
     compileSdk {
         version = release(libs.versions.android.compileSdk.get().toInt()) {
             minorApiLevel = libs.versions.android.compileSdkMinor.get().toInt()
@@ -28,7 +28,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.mmdpuff.kotlib"
+        applicationId = "io.github.kotlib"
         minSdk = libs.versions.android.minSdk.get().toInt()
         targetSdk = libs.versions.android.targetSdk.get().toInt()
         versionCode = 1

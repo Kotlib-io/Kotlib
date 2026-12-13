@@ -17,11 +17,11 @@ dependencies {
 
 compose.desktop {
     application {
-        mainClass = "com.mmdpuff.kotlib.MainKt"
+        mainClass = "io.github.kotlib.MainKt"
 
         nativeDistributions {
             targetFormats(TargetFormat.Dmg, TargetFormat.Msi, TargetFormat.Deb)
-            packageName = "com.mmdpuff.kotlib"
+            packageName = "io.github.kotlib"
             packageVersion = "1.0.0"
         }
     }
