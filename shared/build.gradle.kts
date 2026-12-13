@@ -90,7 +90,6 @@ kotlin {
     sourceSets {
 
         commonMain.dependencies {
-
             // ---------- Compose ----------
             implementation(libs.compose.runtime)
             implementation(libs.compose.foundation)
@@ -130,8 +129,7 @@ kotlin {
         }
 
         androidMain.dependencies {
-
-            // ---------- Compose ----------
+           // ---------- Compose ----------
             implementation(libs.compose.uiToolingPreview)
 
             // ---------- Coroutines ----------
