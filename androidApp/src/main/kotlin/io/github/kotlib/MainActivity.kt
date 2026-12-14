@@ -25,7 +25,6 @@ class MainActivity : ComponentActivity() {
             window.decorView
         )
 
-        // آیکون‌های تیره برای پس‌زمینه روشن
         insetsController.isAppearanceLightStatusBars = true
         insetsController.isAppearanceLightNavigationBars = true
 
@@ -46,7 +45,6 @@ class MainActivity : ComponentActivity() {
 
                             provider.remove()
 
-                            // تنظیم مجدد بعد از خروج اسپلش
                             insetsController
                                 .isAppearanceLightStatusBars = true
 
