@@ -11,6 +11,9 @@ kotlin {
     }
 }
 dependencies {
+    // ---------- Splash Screen ----------
+    implementation(libs.androidx.core.splashscreen)
+
     implementation(project(":shared"))
 
     implementation(libs.androidx.activity.compose)
