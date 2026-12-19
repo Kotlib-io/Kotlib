@@ -11,53 +11,28 @@ import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.core.view.WindowCompat
 
 class MainActivity : ComponentActivity() {
-
     override fun onCreate(savedInstanceState: Bundle?) {
-
         val splashScreen = installSplashScreen()
-
         super.onCreate(savedInstanceState)
-
         enableEdgeToEdge()
-
         val insetsController = WindowCompat.getInsetsController(
-            window,
-            window.decorView
+            window, window.decorView
         )
-
         insetsController.isAppearanceLightStatusBars = true
         insetsController.isAppearanceLightNavigationBars = true
-
         splashScreen.setOnExitAnimationListener { provider ->
-
-            provider.iconView.animate()
-                .rotationBy(360f)
-                .setDuration(750L)
-                .setInterpolator(
-                    PathInterpolator(0.4f, 0f, 0.2f, 1f)
-                )
-                .withEndAction {
-
-                    provider.view.animate()
-                        .alpha(0f)
-                        .setDuration(220L)
-                        .withEndAction {
-
-                            provider.remove()
-
-                            insetsController
-                                .isAppearanceLightStatusBars = true
-
-                            insetsController
-                                .isAppearanceLightNavigationBars = true
-                        }
-                        .start()
-                }
-                .start()
+            provider.iconView.animate().rotationBy(360f).setDuration(750L).setInterpolator(
+                PathInterpolator(0.4f, 0f, 0.2f, 1f)
+            ).withEndAction {
+                provider.view.animate().alpha(0f).setDuration(220L).withEndAction {
+                    provider.remove()
+                    insetsController.isAppearanceLightStatusBars = true
+                    insetsController.isAppearanceLightNavigationBars = true
+                }.start()
+            }.start()
         }
-
         setContent {
-            App()
+            Kotlib()
         }
     }
 }
@@ -65,5 +40,5 @@ class MainActivity : ComponentActivity() {
 @Preview
 @Composable
 fun AppAndroidPreview() {
-    App()
+    Kotlib()
 }
