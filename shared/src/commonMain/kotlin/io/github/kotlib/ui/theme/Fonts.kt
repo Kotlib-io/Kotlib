@@ -1,15 +1,55 @@
 package io.github.kotlib.ui.theme
 
-
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
-import org.jetbrains.compose.resources.Font
-
 import kotlib.shared.generated.resources.Res
-import kotlib.shared.generated.resources.*
+import kotlib.shared.generated.resources.inter_black
+import kotlib.shared.generated.resources.inter_black_italic
+import kotlib.shared.generated.resources.inter_bold
+import kotlib.shared.generated.resources.inter_bold_italic
+import kotlib.shared.generated.resources.inter_extra_bold
+import kotlib.shared.generated.resources.inter_extra_bold_italic
+import kotlib.shared.generated.resources.inter_extra_light
+import kotlib.shared.generated.resources.inter_extra_light_italic
+import kotlib.shared.generated.resources.inter_italic
+import kotlib.shared.generated.resources.inter_light
+import kotlib.shared.generated.resources.inter_light_italic
+import kotlib.shared.generated.resources.inter_medium
+import kotlib.shared.generated.resources.inter_medium_italic
+import kotlib.shared.generated.resources.inter_regular
+import kotlib.shared.generated.resources.inter_semi_bold
+import kotlib.shared.generated.resources.inter_semi_bold_italic
+import kotlib.shared.generated.resources.inter_thin
+import kotlib.shared.generated.resources.inter_thin_italic
+import kotlib.shared.generated.resources.jet_brains_mono_bold
+import kotlib.shared.generated.resources.jet_brains_mono_bold_italic
+import kotlib.shared.generated.resources.jet_brains_mono_extra_bold
+import kotlib.shared.generated.resources.jet_brains_mono_extra_bold_italic
+import kotlib.shared.generated.resources.jet_brains_mono_extra_light
+import kotlib.shared.generated.resources.jet_brains_mono_extra_light_italic
+import kotlib.shared.generated.resources.jet_brains_mono_italic
+import kotlib.shared.generated.resources.jet_brains_mono_light
+import kotlib.shared.generated.resources.jet_brains_mono_light_italic
+import kotlib.shared.generated.resources.jet_brains_mono_medium
+import kotlib.shared.generated.resources.jet_brains_mono_medium_italic
+import kotlib.shared.generated.resources.jet_brains_mono_regular
+import kotlib.shared.generated.resources.jet_brains_mono_semi_bold
+import kotlib.shared.generated.resources.jet_brains_mono_semi_bold_italic
+import kotlib.shared.generated.resources.jet_brains_mono_thin
+import kotlib.shared.generated.resources.jet_brains_mono_thin_italic
+import kotlib.shared.generated.resources.vazirmatn_black
+import kotlib.shared.generated.resources.vazirmatn_bold
+import kotlib.shared.generated.resources.vazirmatn_extra_bold
+import kotlib.shared.generated.resources.vazirmatn_extra_light
+import kotlib.shared.generated.resources.vazirmatn_light
+import kotlib.shared.generated.resources.vazirmatn_medium
+import kotlib.shared.generated.resources.vazirmatn_regular
+import kotlib.shared.generated.resources.vazirmatn_semi_bold
+import kotlib.shared.generated.resources.vazirmatn_thin
+import org.jetbrains.compose.resources.Font
 
 @Composable
 internal fun rememberInterFontFamily(): FontFamily {
