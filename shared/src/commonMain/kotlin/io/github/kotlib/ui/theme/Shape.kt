@@ -10,4 +10,4 @@ val AppShapes = Shapes(
     medium = RoundedCornerShape(24.dp),
     large = RoundedCornerShape(32.dp),
     extraLarge = RoundedCornerShape(40.dp)
-)
+)   
