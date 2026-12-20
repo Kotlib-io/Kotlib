@@ -21,7 +21,8 @@ fun KotlibTheme(
         MaterialTheme(
             colorScheme = colorScheme,
             typography = typography,
-            content = content
+            content = content,
+            shapes = AppShapes,
         )
     }
 }
