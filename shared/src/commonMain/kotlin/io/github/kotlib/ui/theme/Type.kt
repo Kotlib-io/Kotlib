@@ -39,7 +39,8 @@ internal fun createTypography(
         headlineMedium = defaults.headlineMedium.withAppFont(),
         headlineSmall = defaults.headlineSmall.withAppFont(),
 
-        titleLarge = defaults.titleLarge.withAppFont(),
+        titleLarge = defaults.titleLarge.withAppFont()
+            .copy(fontWeight = FontWeight.SemiBold, fontSize = 24.sp),
         titleMedium = defaults.titleMedium.withAppFont(),
         titleSmall = defaults.titleSmall.withAppFont(),
 
@@ -103,7 +104,7 @@ internal fun rememberExtendedTypography(): ExtendedTypography {
             ),
             codeMedium = baseStyle.copy(
                 fontSize = 14.sp,
-                lineHeight = 20.sp
+                lineHeight = 24.sp
             ),
             codeSmall = baseStyle.copy(
                 fontSize = 12.sp,

@@ -1,0 +1,5 @@
+<resources>
+    <string name="code_example_title">Example</string>
+    <string name="copy_example">Copy example</string>
+    <string name="copied">Copied!</string>
+</resources>
