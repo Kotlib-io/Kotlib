@@ -1,5 +1,9 @@
 <resources>
     <string name="code_example_title">Example</string>
+    <string name="version_catalog">Version Catalog</string>
+    <string name="libs_versions">libs.versions.toml</string>
+    <string name="build_gradle">build.gradle.kts</string>
+    <string name="copy">Copy</string>
     <string name="copy_example">Copy example</string>
     <string name="copied">Copied!</string>
     <string name="versions">Versions</string>
