@@ -18,7 +18,9 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import io.github.kotlib.ui.theme.KotlibTheme
 import io.github.kotlib.ui.theme.extendedTypography
 import kotlib.shared.generated.resources.Res
 import kotlib.shared.generated.resources.code_example_title
@@ -95,5 +97,43 @@ fun CodeExample(
                 )
             }
         }
+    }
+}
+
+@Composable
+@Preview(name = "Light")
+fun CodeExampleLightPreview() {
+    KotlibTheme(darkTheme = false) {
+        CodeExample(
+            description = "A request, in just a few lines.",
+            code = "val client = HttpClient {\n" +
+                    "  install(ContentNegotiation) {\n" +
+                    "    json()\n" +
+                    "  }\n" +
+                    "}\n" +
+                    "\n" +
+                    "val response = client.get(\n" +
+                    "  \"https://api.example.com/libraries\"\n" +
+                    ")"
+        )
+    }
+}
+
+@Composable
+@Preview(name = "Dark")
+fun CodeExampleDarkPreview() {
+    KotlibTheme(darkTheme = true) {
+        CodeExample(
+            description = "A request, in just a few lines.",
+            code = "val client = HttpClient {\n" +
+                    "  install(ContentNegotiation) {\n" +
+                    "    json()\n" +
+                    "  }\n" +
+                    "}\n" +
+                    "\n" +
+                    "val response = client.get(\n" +
+                    "  \"https://api.example.com/libraries\"\n" +
+                    ")"
+        )
     }
 }
