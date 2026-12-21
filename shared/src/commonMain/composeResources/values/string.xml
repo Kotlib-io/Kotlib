@@ -2,4 +2,7 @@
     <string name="code_example_title">Example</string>
     <string name="copy_example">Copy example</string>
     <string name="copied">Copied!</string>
+    <string name="versions">Versions</string>
+    <string name="release_history">Release History</string>
+    <string name="github_releases_link">View all releases on GitHub ↗</string>
 </resources>
