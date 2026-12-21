@@ -5,4 +5,6 @@
     <string name="versions">Versions</string>
     <string name="release_history">Release History</string>
     <string name="github_releases_link">View all releases on GitHub ↗</string>
+    <string name="previews">Previews</string>
+    <string name="headless_library">Headless library</string>
 </resources>
