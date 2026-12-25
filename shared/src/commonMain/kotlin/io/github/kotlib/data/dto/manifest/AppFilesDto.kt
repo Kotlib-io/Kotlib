@@ -1,4 +1,4 @@
-package io.github.kotlib.data.dto
+package io.github.kotlib.data.dto.manifest
 
 import kotlinx.serialization.Serializable
 
