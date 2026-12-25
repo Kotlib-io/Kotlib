@@ -1,5 +1,6 @@
 package io.github.kotlib.data.dto.catalog
 
+import io.github.kotlib.data.dto.common.LocalizedTextDto
 import kotlinx.serialization.Serializable
 
 @Serializable

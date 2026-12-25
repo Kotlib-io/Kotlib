@@ -1,4 +1,4 @@
-package io.github.kotlib.data.dto.catalog
+package io.github.kotlib.data.dto.common
 
 import kotlinx.serialization.Serializable
 
