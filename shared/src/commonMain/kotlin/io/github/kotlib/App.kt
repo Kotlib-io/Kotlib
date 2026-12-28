@@ -18,8 +18,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
-import io.github.kotlib.di.appModule
-import io.github.kotlib.di.networkModule
+import io.github.kotlib.di.sharedModules
 import io.github.kotlib.ui.theme.KotlibTheme
 import kotlib.shared.generated.resources.Res
 import kotlib.shared.generated.resources.compose_multiplatform
@@ -32,7 +31,7 @@ import org.koin.dsl.KoinConfiguration
 fun Kotlib() {
     KoinApplication(
         configuration = KoinConfiguration {
-            modules(appModule, networkModule)
+            modules(sharedModules)
         }
     ) {
         KotlibTheme {
