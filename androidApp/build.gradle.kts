@@ -11,6 +11,10 @@ kotlin {
     }
 }
 dependencies {
+    // ---------- Koin ----------
+    implementation(libs.koin.core)
+    implementation(libs.koin.android)
+
     // ---------- Splash Screen ----------
     implementation(libs.androidx.core.splashscreen)
 
